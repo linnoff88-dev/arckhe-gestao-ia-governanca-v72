@@ -156,7 +156,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Horizonte's timeline is for practice; your area's is for real.",
-      "fonte": "Rule details: <a href=\"https://linnoff88-dev.github.io/ with set dates</a>, in Professional 2030 Base.",
+      "fonte": "Rule details: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/ with set dates</a>, in Professional 2030 Base.",
       "exercicios": [
         {
           "id": "e1",
@@ -243,17 +243,17 @@
       "links": [
         {
           "t": "Professional 2030 Base: rules with set dates (EU AI Act, PL 2338, NIST, ISO 42001)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "calendario"
         },
         {
           "t": "Profissional 2030 Base: data, LGPD, and vendor choice",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "cadeado"
         },
         {
           "t": "Horizonte Lab: service summary (F10)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "arquivo"
         }
       ]

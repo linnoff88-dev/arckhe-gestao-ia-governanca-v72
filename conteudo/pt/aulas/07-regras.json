@@ -156,7 +156,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "A linha do tempo da Horizonte para treinar; a da sua área para valer.",
-      "fonte": "Detalhe das regras: <a href=\"https://linnoff88-dev.github.io/ com data marcada</a>, no Profissional 2030 Base.",
+      "fonte": "Detalhe das regras: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/ com data marcada</a>, no Profissional 2030 Base.",
       "exercicios": [
         {
           "id": "e1",
@@ -243,17 +243,17 @@
       "links": [
         {
           "t": "Profissional 2030 Base: regras com data marcada (EU AI Act, PL 2338, NIST, ISO 42001)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "calendario"
         },
         {
           "t": "Profissional 2030 Base: dados, LGPD e escolha de fornecedor",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "cadeado"
         },
         {
           "t": "Laboratório Horizonte: resumo de atendimento (F10)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "arquivo"
         }
       ]

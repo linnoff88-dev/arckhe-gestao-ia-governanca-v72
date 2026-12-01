@@ -172,7 +172,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "El panel de Hora para practicar; el de tu agente para valer.",
-      "fonte": "Pieza del laboratorio: <a href=\"https://linnoff88-dev.github.io/ de Hora</a> (F11).",
+      "fonte": "Pieza del laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/ de Hora</a> (F11).",
       "exercicios": [
         {
           "id": "e1",
@@ -282,17 +282,17 @@
       "links": [
         {
           "t": "Laboratorio Horizonte: el panel sin línea de base (F11)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "grafico"
         },
         {
           "t": "G2 · Línea de base y meta (los indicadores del proceso)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "alvo"
         },
         {
           "t": "G4 · Cuánto cuesta producir el resultado (la cuenta de los R$ 6,68)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-governanca-v72/
           "icone": "grafico"
         }
       ]
